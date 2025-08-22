@@ -1,0 +1,16 @@
+.nav{
+    margin-bottom: 1em;
+    font-size: 0.9em;
+    border: 1px solid #282b33;
+}
+
+.nav .nav_item{
+    font-size: 0.8em;
+    color: #282b33;
+}
+
+.nav .nav_dropdown{
+    font-size: 0.8em;
+    margin-left: 1em;
+    color: #282b33;
+}

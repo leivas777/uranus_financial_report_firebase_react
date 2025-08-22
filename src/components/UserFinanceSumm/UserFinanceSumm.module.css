@@ -1,0 +1,26 @@
+.user_finance_header{
+    display: flex;
+    flex-direction: column;
+    padding: 5px 10px;
+    gap: 15px;
+    width: 100%;
+    text-align:center;
+    margin: 10px 0 10px 0;
+}
+
+.user_finance_summ{
+    display: flex;
+    padding: 10px 15px;
+    gap: 25px;
+    border: 1px solid #000;
+    width: 100%;
+}
+
+.user_history_chart {
+    display: flex;
+    padding: 10px 15px;
+}
+
+.user_balance_chart{
+    margin-top: 10px;
+}

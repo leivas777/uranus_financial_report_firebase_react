@@ -1,0 +1,33 @@
+.tableStyles {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.thTdStyles {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.buttonStyles {
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.existingTransactionRow {
+  background-color: #f0f0f0; /* Cor de fundo mais clara para transações existentes */
+  color: #666; /* Cor de texto um pouco mais clara */
+  /* Outros estilos, como borda sutil, etc. */
+}
+
+/* Opcional: para dark mode, inverter as cores */
+@media (prefers-color-scheme: dark) {
+  .existingTransactionRow {
+    background-color: #333; /* Uma cor mais escura para o dark mode */
+    color: #bbb;
+  }
+}

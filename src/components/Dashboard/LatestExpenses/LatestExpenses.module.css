@@ -1,0 +1,42 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.title{
+    text-transform: uppercase;
+    font-size: 1.5em;
+}
+
+.table{
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling:touch;
+    border:1px solid #282b33;
+    padding: 10px;
+}
+
+.table table{
+    min-width: 600px;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table thead{
+    font-size: .8em;
+}
+
+.table tbody {
+    font-size: .7em;
+}
+
+
+@media screen and(min-width:1200px) {
+    .container{
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+}

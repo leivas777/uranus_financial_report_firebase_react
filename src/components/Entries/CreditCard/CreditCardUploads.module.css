@@ -1,0 +1,60 @@
+.body{
+    text-align: center;
+    align-items: center;
+    justify-items: center;
+}
+
+.top{
+    margin-top: 15px;
+
+}
+.inputs{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 50%;
+    margin-top: 5vh;
+}
+.inputs form{
+    display: flex;
+    flex-direction: column;
+    gap: 3vh;
+    align-items: center;
+}
+
+.btns{
+    display: flex;
+    justify-content: center;
+    gap: 5vw;
+    margin-top: 5vh;    
+}
+
+.btn{
+  background-color: #1a8918;
+  color: #fff;
+  text-align: center;
+  cursor: pointer;
+  border-radius: 10px;
+  width: 120px;
+  font-weight: bold;
+  border: none;
+  padding: 10px 15px;
+  font-size: 1em;
+}
+
+.btn:hover{
+  background-color: #0F730C;
+  color: #fff;
+}
+
+.tableStyles {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.thTdStyles {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}

@@ -1,0 +1,30 @@
+.top{
+    margin: .8em 0 ;
+    justify-items: center;
+}
+.top .navbar{
+    width: max-content;
+    max-width: 960px;
+}
+.top_container{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    align-items: stretch;
+}
+
+
+@media screen and (min-width:768px) {
+    .top_container{
+        justify-content: space-between;
+    }
+
+}
+
+@media screen and (min-width: 1200px) {
+    .top_container {
+        max-width: 1200px; /* Limita a largura máxima do container principal */
+        margin: 0 auto; /* Centraliza o container na página */
+    }
+}

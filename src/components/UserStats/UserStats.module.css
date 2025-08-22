@@ -1,0 +1,17 @@
+.user_home_header{
+    display: flex;
+    border: 1px solid #000;
+    width: 50%;
+    padding: 10px 10px ;
+}
+
+.user_home_data{
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    margin-left: 10%;
+}
+
+.user_home_header span{
+    margin-bottom: .8em;   
+}

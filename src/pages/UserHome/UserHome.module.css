@@ -1,0 +1,18 @@
+.user_home{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.user_home .link a{
+
+    color: #000;
+    text-shadow: 1px 1px 2px #bbb;
+    text-decoration: none;
+}
+.user_home .link a:hover{
+    text-shadow: 1px 1px 2px #000;
+}
+
+
+

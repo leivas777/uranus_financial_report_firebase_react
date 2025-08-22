@@ -1,0 +1,53 @@
+.top{
+    margin: .8em 0 ;
+    justify-items: center;
+}
+
+.navbar{
+    width: max-content;
+    max-width: 960px;
+}
+
+.form_container{
+    text-align: center;
+    
+}
+
+.form_container h1{
+    font-size: 2em;
+    text-transform: uppercase;
+}
+
+.form_container p{
+    font-size: 0.8em;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    font-size: .8rem;
+    gap: 10px;
+    
+}
+
+.form_bottom,
+.form_middle{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.form label{
+    display: flex;
+    flex-direction: column;
+}
+
+.form select,
+.form .date{
+    max-width: fit-content;
+}
+
+.form .amount{
+    max-width: 80%;
+}
